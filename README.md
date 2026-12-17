@@ -45,6 +45,6 @@ FE-B 담당으로 세 화면을 컴포넌트로 분리하고 커뮤니티 기능
 ## 기술
 
 **주력** Java 17 · Spring Boot · PostgreSQL · React · TypeScript
-**경험** C# WinForms · Python(pandas, LightGBM) · Next.js · FastAPI 연동 · Git/GitHub PR 협업
+**경험** C# WinForms · Python(FastAPI 서버 저장소·pytest, 수업 실습 pandas·scikit-learn) · Next.js · Git/GitHub PR 협업
 
 팀 프로젝트에서는 제가 맡은 부분만 기여로 표시했습니다. 개인 프로젝트에는 AI 개발 도구(Codex, Claude Code)를 활용했고, 각 README에 사용 범위를 밝혔습니다.
